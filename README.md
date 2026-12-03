@@ -31,6 +31,6 @@ I work mainly with HTML, CSS and JavaScript and enjoy turning ideas into practic
 
 ## Contact
 
-**Email:** [ramzandianial2010@gmail.com](mailto:ramzandianial2010@gmail.com)
+**Email:** [r91842244@gmail.com](mailto:r91842244@gmail.com)
 
 **GitHub:** [github.com/danialramzani](https://github.com/danialramzani)
